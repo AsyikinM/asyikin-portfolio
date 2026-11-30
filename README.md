@@ -1,2 +1,0 @@
-# asyikin-portfolio
-Marketing Portfolio
